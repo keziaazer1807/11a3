@@ -1,0 +1,144 @@
+{
+  "themes": [
+    {
+      "name": "Yellow",
+      "skins": [
+        {
+          "src": "skins/duck-1.png",
+          "thumb": "skins/thumbs/duck-1.webp",
+          "lg": "skins/thumbs/duck-1-lg.webp"
+        }
+      ]
+    },
+    {
+      "name": "Colorful",
+      "skins": [
+        {
+          "src": "skins/Colors/duck-5.png",
+          "thumb": "skins/thumbs/Colors/duck-5.webp",
+          "lg": "skins/thumbs/Colors/duck-5-lg.webp"
+        },
+        {
+          "src": "skins/Colors/duck-7.png",
+          "thumb": "skins/thumbs/Colors/duck-7.webp",
+          "lg": "skins/thumbs/Colors/duck-7-lg.webp"
+        },
+        {
+          "src": "skins/Colors/duck-12.png",
+          "thumb": "skins/thumbs/Colors/duck-12.webp",
+          "lg": "skins/thumbs/Colors/duck-12-lg.webp"
+        },
+        {
+          "src": "skins/Colors/duck-33.png",
+          "thumb": "skins/thumbs/Colors/duck-33.webp",
+          "lg": "skins/thumbs/Colors/duck-33-lg.webp"
+        }
+      ]
+    },
+    {
+      "name": "Lifestyles",
+      "skins": [
+        {
+          "src": "skins/Lifestyles/duck-2.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-2.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-2-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-4.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-4.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-4-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-5.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-5.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-5-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-9.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-9.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-9-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-15.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-15.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-15-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-18.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-18.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-18-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-30.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-30.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-30-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-38.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-38.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-38-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-44.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-44.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-44-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-60.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-60.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-60-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-62.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-62.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-62-lg.webp"
+        },
+        {
+          "src": "skins/Lifestyles/duck-138.png",
+          "thumb": "skins/thumbs/Lifestyles/duck-138.webp",
+          "lg": "skins/thumbs/Lifestyles/duck-138-lg.webp"
+        }
+      ]
+    },
+    {
+      "name": "Mythology",
+      "skins": [
+        {
+          "src": "skins/Mythology/duck-1.png",
+          "thumb": "skins/thumbs/Mythology/duck-1.webp",
+          "lg": "skins/thumbs/Mythology/duck-1-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-3.png",
+          "thumb": "skins/thumbs/Mythology/duck-3.webp",
+          "lg": "skins/thumbs/Mythology/duck-3-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-6.png",
+          "thumb": "skins/thumbs/Mythology/duck-6.webp",
+          "lg": "skins/thumbs/Mythology/duck-6-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-9.png",
+          "thumb": "skins/thumbs/Mythology/duck-9.webp",
+          "lg": "skins/thumbs/Mythology/duck-9-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-10.png",
+          "thumb": "skins/thumbs/Mythology/duck-10.webp",
+          "lg": "skins/thumbs/Mythology/duck-10-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-13.png",
+          "thumb": "skins/thumbs/Mythology/duck-13.webp",
+          "lg": "skins/thumbs/Mythology/duck-13-lg.webp"
+        },
+        {
+          "src": "skins/Mythology/duck-15.png",
+          "thumb": "skins/thumbs/Mythology/duck-15.webp",
+          "lg": "skins/thumbs/Mythology/duck-15-lg.webp"
+        }
+      ]
+    }
+  ]
+}
